@@ -4,19 +4,14 @@
 <meta charset="utf-8">
 <title>Vem Comigo Litoral — Transfer e passeios no litoral sul de PE</title>
 <meta name="description" content="Reserve transfer, viagens e passeios em Porto de Galinhas, Carneiros, Maragogi e todo o litoral sul de Pernambuco.">
-<link rel="icon" type="image/png" href="/favicon.png">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Vem Comigo Litoral">
 <meta property="og:description" content="Reserve transfer, viagens e passeios no litoral sul de Pernambuco.">
-<meta property="og:image" content="__ZAPIA_SITE_ORIGIN__/_z/og.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="__ZAPIA_SITE_ORIGIN__/_z/og.png">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="manifest" href="__ZAPIA_SITE_URL__/manifest.webmanifest">
 <meta name="theme-color" content="#2E9BD0">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="apple-mobile-web-app-title" content="Vem Comigo">
-<link rel="apple-touch-icon" href="__ZAPIA_SITE_URL__/apple-touch-icon.png">
 <style>
 *{box-sizing:border-box;margin:0}
 body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#F4F9FA;color:#16323A;font-size:16px;line-height:1.45;padding-bottom:90px}
@@ -49,10 +44,43 @@ input,select,textarea{width:100%;min-height:48px;padding:10px 12px;border:1.5px 
 .err{color:#b3261e;font-size:14px;margin-top:8px;min-height:18px}
 .note{font-size:13px;color:#4b6a72;margin-top:12px}
 .hide{display:none}
+
+.adm-open{display:block;margin:24px auto 0;background:none;border:1.5px solid #0A7E8C;color:#0A7E8C;border-radius:12px;min-height:44px;padding:0 18px;font:inherit;font-weight:700}
+#adm{position:fixed;inset:0;background:#F4F9FA;z-index:99999;overflow:auto;padding-bottom:90px}
+#adm .top{position:sticky;top:0;z-index:5;background:#0A7E8C;color:#fff;padding:12px 0;box-shadow:0 2px 10px #0003}
+#adm .top .wrap{display:flex;align-items:center;justify-content:space-between;gap:8px}
+#adm .top h2{margin:0;font-size:18px}
+#adm .nav{display:flex;gap:6px;overflow-x:auto;padding:10px 0;position:sticky;top:52px;background:#F4F9FA;z-index:4}
+#adm .nav button{flex:0 0 auto;min-height:44px;padding:0 14px;border:0;border-radius:12px;background:#fff;color:#0A7E8C;font:inherit;font-weight:700;box-shadow:0 1px 4px #0002}
+#adm .nav button.on{background:#0A7E8C;color:#fff}
+#adm .kpis{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:6px}
+#adm .kpi{background:#fff;border-radius:14px;padding:14px;box-shadow:0 2px 8px #0001}
+#adm .kpi b{display:block;font-size:24px;color:#0A7E8C}
+#adm .kpi small{color:#4b6a72}
+#adm .it{background:#fff;border-radius:14px;margin-bottom:10px;box-shadow:0 2px 8px #0001;overflow:hidden}
+#adm .it.off{opacity:.6}
+#adm .ih{display:flex;gap:10px;align-items:center;padding:12px;cursor:pointer;min-height:56px}
+#adm .ih .tt{flex:1;min-width:0}
+#adm .ih b{display:block;font-size:15px}
+#adm .ih small{color:#4b6a72;display:block}
+#adm .ih .pr{font-weight:800;color:#0A7E8C;white-space:nowrap}
+#adm .ib{padding:0 12px 12px;border-top:1px solid #e3eef0}
+#adm .g2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+#adm input,#adm select,#adm textarea{min-height:44px}
+#adm .mini{min-height:44px;border:0;border-radius:12px;padding:0 14px;font:inherit;font-weight:700;background:#0A7E8C;color:#fff;margin:6px 6px 0 0;touch-action:manipulation}
+#adm .mini.red{background:#b3261e}#adm .mini.gr{background:#6b8a91}#adm .mini.light{background:#E9FAF7;color:#0A7E8C}
+#adm .sw{width:52px;height:30px;border-radius:15px;background:#c6dadd;position:relative;flex:0 0 auto;border:0;min-height:30px;padding:0}
+#adm .sw::after{content:"";position:absolute;top:3px;left:3px;width:24px;height:24px;border-radius:50%;background:#fff;transition:.15s}
+#adm .sw.on{background:#12B5A6}#adm .sw.on::after{left:25px}
+#adm .dirty{background:#F6C453;color:#0b2f4a;padding:8px 12px;border-radius:10px;font-weight:700;font-size:14px;margin:6px 0}
+#adm .ok{color:#0a7e5a;font-weight:600;margin-top:10px}
+#adm .search{margin:6px 0 10px}
+.soldout{opacity:.5}
+#dlgs .mini{min-height:46px;border:0;border-radius:12px;font:inherit;font-weight:700;background:#0A7E8C;color:#fff}#dlgs .mini.gr{background:#6b8a91}#dlgs input,#dlgs textarea{width:100%;padding:10px;border:1.5px solid #c6dadd;border-radius:12px;font:inherit}
 </style>
 </head>
 <body>
-<header><div class="wrap"><img class="banner" src="https://share.zapia.com/etc0yzwcvfr63ljqbtdgub" alt="Vem Comigo Litoral — Transfer, viagens e passeios"><h1>Vem Comigo Litoral</h1><p>Transfer, viagens e passeios no litoral sul de Pernambuco. Reserve em 1 minuto.</p></div></header>
+<header><div class="wrap"><img class="banner" src="https://share.zapia.com/etc0yzwcvfr63ljqbtdgub" alt="Vem Comigo Litoral — Transfer, viagens e passeios"><h1 id="bn">Vem Comigo Litoral</h1><p>Transfer, viagens e passeios no litoral sul de Pernambuco. Reserve em 1 minuto.</p></div></header>
 
 <div class="wrap">
 <div class="tabs" id="tabs">
@@ -60,7 +88,7 @@ input,select,textarea{width:100%;min-height:48px;padding:10px 12px;border:1.5px 
 <button class="tab" data-t="passeio">⛵ Passeios</button>
 <button class="tab" data-t="viagem">🗺️ Viagens</button>
 </div>
-<noscript><p class="note">Abra esta página no navegador com JavaScript para reservar. Transfer, passeios e viagens no litoral sul de Pernambuco.</p></noscript>
+<noscript><p class="note">Abra esta página no navegador com JavaScript para reservar.</p></noscript>
 
 <h2 id="h-serv">1. Escolha o serviço</h2>
 <div class="cards" id="list"></div>
@@ -72,6 +100,7 @@ input,select,textarea{width:100%;min-height:48px;padding:10px 12px;border:1.5px 
 </div>
 <label>Passageiros</label>
 <div class="step"><button id="m" type="button">−</button><span id="n">2</span><button id="p" type="button">+</button></div>
+<div class="note" id="lim"></div>
 <div id="extra"></div>
 <label for="nome">Seu nome</label><input id="nome" autocomplete="name">
 <label for="tel">Seu WhatsApp</label><input id="tel" type="tel" inputmode="tel" placeholder="(81) 9 0000-0000">
@@ -80,69 +109,236 @@ input,select,textarea{width:100%;min-height:48px;padding:10px 12px;border:1.5px 
 <div class="sum" id="sum"></div>
 <div class="err" id="err"></div>
 <a class="btn" id="go" href="#" target="_blank">Reservar pelo WhatsApp</a>
-<p class="note">Valores de referência por veículo ou por pessoa. A confirmação final de disponibilidade e preço é feita pelo WhatsApp. Pagamento combinado direto com a equipe.</p>
+<p class="note" id="aviso"></p>
+<div class="note" id="contato" style="text-align:center"></div>
+<button class="adm-open" id="admOpen" type="button">🔒 Administrador</button>
+
 </div>
+<div id="adm" class="hide"><div class="wrap" id="admBody"></div></div>
+<div id="dlgs"></div>
 
 <script>
-var WHATSAPP = "5581987152252"; // número com DDI, ex: 5581999999999
-var D = {
+var VERSION="2.0",UPDATED="11/12/2026";
+var DEFAULT_HASH="240be518fabd2724ddb6f04eeb1da5967448d7e831c08c8fa822809f74c720a9"; // senha inicial: admin123
+var DEF={cfg:{nome:"Vem Comigo Litoral",whats:"5581987152252",email:"",insta:"",endereco:"Porto de Galinhas, Ipojuca - PE",horario:"Todos os dias, 6h às 22h",banner:"https://share.zapia.com/etc0yzwcvfr63ljqbtdgub",cor:"#0A7E8C",saudacao:"Olá! Quero reservar pelo",aviso:"Valores de referência por veículo ou por pessoa. A confirmação final de disponibilidade e preço é feita pelo WhatsApp. Pagamento combinado direto com a equipe."},
 transfer:[
- {id:"t1",n:"Aeroporto do Recife → Porto de Galinhas",d:"Carro até 4 pessoas · ~1h10",p:240,u:"veículo"},
- {id:"t2",n:"Aeroporto do Recife → Carneiros / Tamandaré",d:"Carro até 4 pessoas · ~1h40",p:350,u:"veículo"},
- {id:"t3",n:"Aeroporto do Recife → Maragogi (AL)",d:"Carro até 4 pessoas · ~2h30",p:490,u:"veículo"},
- {id:"t4",n:"Recife → Porto de Galinhas",d:"Carro até 4 pessoas · ~1h15",p:250,u:"veículo"},
- {id:"t5",n:"Porto de Galinhas ↔ Maracaípe / Muro Alto",d:"Trecho curto na região",p:90,u:"veículo"},
- {id:"t6",n:"Van executiva (até 14 pessoas)",d:"Grupos · consulte o trecho",p:520,u:"veículo"}],
+ {id:"t1",n:"Aeroporto do Recife → Porto de Galinhas",o:"Aeroporto do Recife (REC)",g:"Porto de Galinhas",d:"Carro até 4 pessoas · ~1h10",p:240,u:"veículo",cap:4,veic:3,min:1,max:0,on:1},
+ {id:"t2",n:"Aeroporto do Recife → Carneiros / Tamandaré",o:"Aeroporto do Recife (REC)",g:"Carneiros / Tamandaré",d:"Carro até 4 pessoas · ~1h40",p:350,u:"veículo",cap:4,veic:3,min:1,max:0,on:1},
+ {id:"t3",n:"Aeroporto do Recife → Maragogi (AL)",o:"Aeroporto do Recife (REC)",g:"Maragogi (AL)",d:"Carro até 4 pessoas · ~2h30",p:490,u:"veículo",cap:4,veic:3,min:1,max:0,on:1},
+ {id:"t4",n:"Recife → Porto de Galinhas",o:"Recife",g:"Porto de Galinhas",d:"Carro até 4 pessoas · ~1h15",p:250,u:"veículo",cap:4,veic:3,min:1,max:0,on:1},
+ {id:"t5",n:"Porto de Galinhas ↔ Maracaípe / Muro Alto",o:"Porto de Galinhas",g:"Maracaípe / Muro Alto",d:"Trecho curto na região",p:90,u:"veículo",cap:4,veic:3,min:1,max:0,on:1},
+ {id:"t6",n:"Van executiva (até 14 pessoas)",o:"A combinar",g:"A combinar",d:"Grupos · consulte o trecho",p:520,u:"veículo",cap:14,veic:1,min:1,max:0,on:1}],
 passeio:[
- {id:"p1",n:"Piscinas Naturais de Porto de Galinhas",d:"Jangada · ~2h",p:80,u:"pessoa"},
- {id:"p2",n:"Praia dos Carneiros + Capela de São Benedito",d:"Dia inteiro · com saída de Porto",p:250,u:"pessoa"},
- {id:"p3",n:"Maracaípe e pôr do sol no Rio Ipojuca",d:"Passeio de barco · ~3h",p:120,u:"pessoa"},
- {id:"p4",n:"Buggy: Muro Alto, Cupe e Camboa",d:"Buggy p/ até 4 pessoas · ~4h",p:470,u:"veículo"},
- {id:"p5",n:"Ilha de Santo Aleixo",d:"Lancha · mergulho e snorkel",p:320,u:"pessoa"},
- {id:"p6",n:"Mergulho batismo em Porto de Galinhas",d:"Com instrutor · equipamento incluso",p:400,u:"pessoa"}],
+ {id:"p1",n:"Piscinas Naturais de Porto de Galinhas",o:"Porto de Galinhas",g:"Piscinas naturais",d:"Jangada · ~2h",p:80,u:"pessoa",cap:0,veic:0,min:1,max:40,on:1},
+ {id:"p2",n:"Praia dos Carneiros + Capela de São Benedito",o:"Porto de Galinhas",g:"Praia dos Carneiros",d:"Dia inteiro · com saída de Porto",p:250,u:"pessoa",cap:0,veic:0,min:1,max:40,on:1},
+ {id:"p3",n:"Maracaípe e pôr do sol no Rio Ipojuca",o:"Maracaípe",g:"Rio Ipojuca",d:"Passeio de barco · ~3h",p:120,u:"pessoa",cap:0,veic:0,min:1,max:30,on:1},
+ {id:"p4",n:"Buggy: Muro Alto, Cupe e Camboa",o:"Porto de Galinhas",g:"Muro Alto, Cupe e Camboa",d:"Buggy p/ até 4 pessoas · ~4h",p:470,u:"veículo",cap:4,veic:5,min:1,max:0,on:1},
+ {id:"p5",n:"Ilha de Santo Aleixo",o:"Porto de Galinhas",g:"Ilha de Santo Aleixo",d:"Lancha · mergulho e snorkel",p:320,u:"pessoa",cap:0,veic:0,min:1,max:20,on:1},
+ {id:"p6",n:"Mergulho batismo em Porto de Galinhas",o:"Porto de Galinhas",g:"Porto de Galinhas",d:"Com instrutor · equipamento incluso",p:400,u:"pessoa",cap:0,veic:0,min:1,max:10,on:1}],
 viagem:[
- {id:"v1",n:"Day use em Carneiros",d:"Ida e volta de Recife · 1 dia",p:290,u:"pessoa"},
- {id:"v2",n:"Bate-volta Porto de Galinhas",d:"Saída de Recife + passeio de jangada",p:240,u:"pessoa"},
- {id:"v3",n:"Roteiro 3 dias no litoral sul",d:"Porto, Carneiros e Maracaípe · c/ transporte",p:1150,u:"pessoa"},
- {id:"v4",n:"Bate-volta Maragogi + passeio de lancha",d:"Saída de Porto de Galinhas · 1 dia",p:450,u:"pessoa"},
- {id:"v5",n:"Viagem sob medida / grupo",d:"Monte o roteiro com a equipe",p:0,u:"orçamento"}]
-};
+ {id:"v1",n:"Day use em Carneiros",o:"Recife",g:"Carneiros",d:"Ida e volta de Recife · 1 dia",p:290,u:"pessoa",cap:0,veic:0,min:1,max:40,on:1},
+ {id:"v2",n:"Bate-volta Porto de Galinhas",o:"Recife",g:"Porto de Galinhas",d:"Saída de Recife + passeio de jangada",p:240,u:"pessoa",cap:0,veic:0,min:1,max:40,on:1},
+ {id:"v3",n:"Roteiro 3 dias no litoral sul",o:"Recife",g:"Porto, Carneiros e Maracaípe",d:"Porto, Carneiros e Maracaípe · c/ transporte",p:1150,u:"pessoa",cap:0,veic:0,min:2,max:20,on:1},
+ {id:"v4",n:"Bate-volta Maragogi + passeio de lancha",o:"Porto de Galinhas",g:"Maragogi (AL)",d:"Saída de Porto de Galinhas · 1 dia",p:450,u:"pessoa",cap:0,veic:0,min:1,max:30,on:1},
+ {id:"v5",n:"Viagem sob medida / grupo",o:"A combinar",g:"A combinar",d:"Monte o roteiro com a equipe",p:0,u:"orçamento",cap:0,veic:0,min:1,max:0,on:1}]};
+var MEM={};
+var store={get:function(k){try{return localStorage.getItem(k)}catch(e){return MEM[k]||null}},set:function(k,v){MEM[k]=v;try{localStorage.setItem(k,v)}catch(e){}},del:function(k){delete MEM[k];try{localStorage.removeItem(k)}catch(e){}}};
+var D;
+try{D=JSON.parse(store.get("vcl_data2")||"null")}catch(e){D=null}
+if(!D||!D.transfer||!D.passeio||!D.viagem)D=JSON.parse(JSON.stringify(DEF));
+if(!D.cfg)D.cfg={};for(var _k in DEF.cfg)if(D.cfg[_k]==null)D.cfg[_k]=DEF.cfg[_k];
 var T="transfer",S=null,N=2,$=function(i){return document.getElementById(i)};
-var money=function(v){return "R$ "+v.toLocaleString("pt-BR")};
+var money=function(v){return "R$ "+Number(v).toLocaleString("pt-BR",{minimumFractionDigits:v%1?2:0,maximumFractionDigits:2})};
+function esc(v){return String(v==null?"":v).replace(/&/g,"&amp;").replace(/"/g,"&quot;").replace(/</g,"&lt;")}
 var NAMES={transfer:"Escolha o trecho",passeio:"Escolha o passeio",viagem:"Escolha a viagem"};
-function find(){var a=D[T];for(var i=0;i<a.length;i++)if(a[i].id===S)return a[i];return null}
-function total(s){if(!s)return 0;if(s.u==="pessoa")return s.p*N;if(s.u==="veículo"){var c=T==="transfer"&&s.id==="t6"?14:4;return s.p*Math.ceil(N/c)}return s.p}
+function find(){var a=D[T];for(var i=0;i<a.length;i++)if(a[i].id===S&&a[i].on)return a[i];return null}
+function maxP(s){if(!s)return 40;if(s.u==="veículo"&&s.cap&&s.veic)return s.cap*s.veic;return s.max||40}
+function minP(s){return s&&s.min?s.min:1}
+function total(s){if(!s)return 0;if(s.u==="pessoa")return s.p*N;if(s.u==="veículo")return s.p*Math.ceil(N/(s.cap||4));return s.p}
 function render(){
+ \(("bn").textContent=D.cfg.nome;\)("aviso").textContent=D.cfg.aviso;document.title=D.cfg.nome;
+ var bi=document.querySelector(".banner");if(bi&&D.cfg.banner&&bi.getAttribute("src")!==D.cfg.banner)bi.src=D.cfg.banner;
+ var st=$("dynst");if(!st){st=document.createElement("style");st.id="dynst";document.head.appendChild(st)}
+ var cc=/^#[0-9a-fA-F]{6}$/.test(D.cfg.cor)?D.cfg.cor:"#0A7E8C";st.textContent=".tab{color:"+cc+"}.tab.on{background:"+cc+";color:#fff}.card .p,.sum .t{color:"+cc+"}";
+ var ct=[];if(D.cfg.horario)ct.push("🕒 "+esc(D.cfg.horario));if(D.cfg.endereco)ct.push("📍 "+esc(D.cfg.endereco));if(D.cfg.email)ct.push("✉️ "+esc(D.cfg.email));if(D.cfg.insta)ct.push("📷 "+esc(D.cfg.insta));$("contato").innerHTML=ct.join("<br>");
  $("h-serv").textContent="1. "+NAMES[T];
- var h="";D[T].forEach(function(s){
-  h+='<button type="button" class="card'+(s.id===S?' sel':'')+'" data-id="'+s.id+'"><span class="p">'+(s.p?money(s.p):'Sob consulta')+'</span><b>'+s.n+'</b><small>'+s.d+(s.p?' · por '+s.u:'')+'</small></button>'});
+ var h="",any=0;D[T].forEach(function(s){if(!s.on)return;any=1;
+  var rota=(s.o||s.g)?'<br><small>📍 '+esc(s.o)+' → '+esc(s.g)+'</small>':'';
+  h+='<button type="button" class="card'+(s.id===S?' sel':'')+'" data-id="'+s.id+'"><span class="p">'+(s.p?money(s.p):'Sob consulta')+'</span><b>'+esc(s.n)+'</b><small>'+esc(s.d)+(s.p?' · por '+s.u:'')+'</small>'+rota+'</button>'});
+ if(!any)h='<p class="note">Nenhum serviço disponível no momento. Fale conosco pelo WhatsApp.</p>';
  $("list").innerHTML=h;
- var s=find(),t=total(s);
- $("n").textContent=N;
- var u=s&&s.u==="veículo"?(T==="transfer"&&s.id==="t6"?14:4):0;
+ var s=find();
+ if(s){var mx=maxP(s),mn=minP(s);if(N>mx)N=mx;if(N<mn)N=mn}
+ var t=total(s);$("n").textContent=N;
+ $("lim").textContent=s?("Mínimo "+minP(s)+" · máximo "+maxP(s)+" pessoa(s)"+(s.u==="veículo"&&s.cap?" · "+s.cap+" por veículo":"")):"";
  $("sum").innerHTML=s?
-  '<div><span>'+s.n+'</span></div><div><span>'+N+' passageiro(s)</span><span>'+(s.u==="pessoa"?money(s.p)+' x '+N:(s.p?Math.ceil(N/(u||4))+' veículo(s)':''))+'</span></div><div class="t"><span>Total estimado</span><span>'+(s.p?money(t):'Sob consulta')+'</span></div>'
+  '<div><span>'+esc(s.n)+'</span></div>'+((s.o||s.g)?'<div><span>Partida</span><span>'+esc(s.o)+'</span></div><div><span>Chegada</span><span>'+esc(s.g)+'</span></div>':'')+'<div><span>'+N+' passageiro(s)</span><span>'+(s.u==="pessoa"?money(s.p)+' x '+N:(s.p&&s.u==="veículo"?Math.ceil(N/(s.cap||4))+' veículo(s)':''))+'</span></div><div class="t"><span>Total estimado</span><span>'+(s.p?money(t):'Sob consulta')+'</span></div>'
   :'<div><span>Selecione um serviço acima</span></div>';
- var vt=T==="transfer";
- $("extra").innerHTML=vt?'<label for="end">Endereço de embarque / hotel</label><input id="end" placeholder="Ex: Voo AD 1234 ou nome do hotel">':'<label for="end">Local de encontro / hotel</label><input id="end" placeholder="Nome do hotel ou pousada">';
+ $("extra").innerHTML=T==="transfer"?'<label for="end">Endereço de embarque / hotel</label><input id="end" placeholder="Ex: Voo AD 1234 ou nome do hotel">':'<label for="end">Local de encontro / hotel</label><input id="end" placeholder="Nome do hotel ou pousada">';
 }
 $("tabs").onclick=function(e){var b=e.target.closest(".tab");if(!b)return;T=b.dataset.t;S=null;
  document.querySelectorAll(".tab").forEach(function(x){x.classList.toggle("on",x===b)});render()};
 $("list").onclick=function(e){var c=e.target.closest(".card");if(!c)return;S=c.dataset.id;
- var end=$("end")?$("end").value:"";render();if($("end"))$("end").value=end};
-$("m").onclick=function(){if(N>1){N--;render()}};
-$("p").onclick=function(){if(N<40){N++;render()}};
+ var end=\(("end")?\)("end").value:"";render();if(\(("end"))\)("end").value=end};
+$("m").onclick=function(){var s=find();if(N>minP(s)){N--;render()}};
+$("p").onclick=function(){var s=find();if(N<maxP(s)){N++;render()}};
 $("go").onclick=function(e){
  var s=find(),err="";
- if(!s)err="Escolha um serviço.";else if(!$("data").value)err="Escolha a data.";else if(!$("nome").value.trim())err="Informe seu nome.";else if($("tel").value.replace(/\D/g,"").length<10)err="Informe seu WhatsApp com DDD.";
+ if(!s)err="Escolha um serviço.";else if(!\(("data").value)err="Escolha a data.";else if(!\)("nome").value.trim())err="Informe seu nome.";else if($("tel").value.replace(/\D/g,"").length<10)err="Informe seu WhatsApp com DDD.";
  $("err").textContent=err;
  if(err){e.preventDefault();return}
  var dt=$("data").value.split("-").reverse().join("/");
- var m="Olá! Quero reservar pelo *Vem Comigo Litoral*:\n\n*Serviço:* "+s.n+"\n*Data:* "+dt+" às "+$("hora").value+"\n*Passageiros:* "+N+"\n*Local:* "+($("end").value||"a combinar")+"\n*Total estimado:* "+(s.p?money(total(s)):"sob consulta")+"\n*Nome:* "+$("nome").value+"\n*WhatsApp:* "+$("tel").value+(($("obs").value)?"\n*Obs:* "+$("obs").value:"");
- this.href="https://wa.me/"+WHATSAPP+"?text="+encodeURIComponent(m);
+ var m=D.cfg.saudacao+" *"+D.cfg.nome+"*:\n\n*Serviço:* "+s.n+"\n*Partida:* "+s.o+"\n*Chegada:* "+s.g+"\n*Data:* "+dt+" às "+\(("hora").value+"\n*Passageiros:* "+N+(s.u==="veículo"?"\n*Veículos:* "+Math.ceil(N/(s.cap||4)):"")+"\n*Local de embarque:* "+(\)("end").value||"a combinar")+"\n*Total estimado:* "+(s.p?money(total(s)):"sob consulta")+"\n*Nome:* "+\(("nome").value+"\n*WhatsApp:* "+\)("tel").value+((\(("obs").value)?"\n*Obs:* "+\)("obs").value:"");
+ this.href="https://wa.me/"+D.cfg.whats+"?text="+encodeURIComponent(m);
 };
-var d=new Date();d.setDate(d.getDate()+1);$("data").value=d.toISOString().slice(0,10);$("data").min=new Date().toISOString().slice(0,10);
+var d=new Date();d.setDate(d.getDate()+1);\(("data").value=d.toISOString().slice(0,10);\)("data").min=new Date().toISOString().slice(0,10);
 render();
+
+/* ================= ADMIN ================= */
+var AD=null,AV="dash",OPEN=null,Q="",DIRTY=false,MSG="";
+var ANAMES={transfer:"🚐 Transfer",passeio:"⛵ Passeios",viagem:"🗺️ Viagens"};
+function sha256(m){var K=[],H=[],i,j,p=0;function R(x,n){return(x>>>n)|(x<<(32-n))}
+ var isP=function(n){for(var k=2;k*k<=n;k++)if(n%k==0)return 0;return 1};
+ for(var c=2;p<64;c++)if(isP(c)){var cb=Math.pow(c,1/3);K[p]=((cb-Math.floor(cb))*4294967296)|0;if(p<8){var sq=Math.sqrt(c);H[p]=((sq-Math.floor(sq))*4294967296)|0}p++}
+ var b=unescape(encodeURIComponent(m)),l=b.length,w=[];
+ for(i=0;i<l;i++)w[i>>2]|=b.charCodeAt(i)<<(24-(i%4)*8);
+ w[l>>2]|=0x80<<(24-(l%4)*8);var n=(((l+8)>>6)+1)*16;w[n-1]=l*8;
+ for(var o=0;o<n;o+=16){var W=w.slice(o,o+16),a=H.slice(0);
+  for(j=0;j<64;j++){if(j>=16){var s0=R(W[j-15],7)^R(W[j-15],18)^(W[j-15]>>>3),s1=R(W[j-2],17)^R(W[j-2],19)^(W[j-2]>>>10);W[j]=(W[j-16]+s0+W[j-7]+s1)|0}
+   var S1=R(a[4],6)^R(a[4],11)^R(a[4],25),ch=(a[4]&a[5])^(~a[4]&a[6]),t1=(a[7]+S1+ch+K[j]+W[j])|0,S0=R(a[0],2)^R(a[0],13)^R(a[0],22),mj=(a[0]&a[1])^(a[0]&a[2])^(a[1]&a[2]),t2=(S0+mj)|0;
+   a=[(t1+t2)|0,a[0],a[1],a[2],(a[3]+t1)|0,a[4],a[5],a[6]]}
+  for(j=0;j<8;j++)H[j]=(H[j]+a[j])|0}
+ return H.map(function(x){return("00000000"+(x>>>0).toString(16)).slice(-8)}).join("")}
+async function sha(t){try{if(window.crypto&&crypto.subtle){var b=await crypto.subtle.digest("SHA-256",new TextEncoder().encode(t));return Array.from(new Uint8Array(b)).map(function(x){return x.toString(16).padStart(2,"0")}).join("")}}catch(e){}return sha256(t)}
+function dlg(msg,input,ok){return new Promise(function(res){
+ var o=document.createElement("div");o.style.cssText="position:fixed;inset:0;background:#0008;z-index:100000;display:flex;align-items:center;justify-content:center;padding:20px";
+ o.innerHTML='<div style="background:#fff;border-radius:16px;padding:18px;max-width:380px;width:100%"><p style="font-weight:600;margin-bottom:8px">'+esc(msg)+'</p>'+(input?(input==="t"?'<textarea id="dI" rows="4"></textarea>':'<input id="dI" '+(input==="pw"?'type="password"':'')+'>'):'')+'<div style="display:flex;gap:8px;margin-top:12px"><button class="mini gr" id="dN" type="button" style="flex:1">'+(ok===false?'Fechar':'Cancelar')+'</button>'+(ok===false?'':'<button class="mini" id="dY" type="button" style="flex:1">OK</button>')+'</div></div>';
+ $("dlgs").appendChild(o);var i=o.querySelector("#dI");if(i)i.focus();
+ function done(v){o.remove();res(v)}
+ o.querySelector("#dN").onclick=function(){done(input?null:false)};
+ var y=o.querySelector("#dY");if(y)y.onclick=function(){done(input?i.value:true)}})}
+$("admOpen").onclick=async function(){try{
+ var pw=await dlg("Senha do administrador:","pw");if(pw===null)return;
+ var h=await sha(pw),cur=store.get("vcl_hash")||DEFAULT_HASH;
+ if(h!==cur){await dlg("Senha incorreta.",0,false);return}
+ AD=JSON.parse(JSON.stringify(D));AV="dash";OPEN=null;Q="";DIRTY=false;MSG="";
+ $("adm").classList.remove("hide");document.body.style.overflow="hidden";admRender()}catch(er){await dlg("Erro: "+er.message,0,false)}};
+function nid(){return "x"+Date.now().toString(36)+Math.floor(Math.random()*99)}
+function fld(l,f,v,type,ex){return '<label>'+l+'</label><input data-f="'+f+'" '+(type?'type="'+type+'" inputmode="decimal" min="0" ':'')+(ex||'')+' value="'+esc(v)+'">'}
+function admRender(){
+ var h='<div class="top"><div class="wrap"><h2>⚙️ Painel do administrador</h2><div><button class="mini" id="aSave" type="button" style="margin:0">💾 Salvar</button> <button class="mini gr" id="aClose" type="button" style="margin:0">Sair</button></div></div></div><div class="wrap">';
+ h+='<div class="nav"><button data-v="dash" class="'+(AV==="dash"?'on':'')+'">📊 Resumo</button>';
+ for(var k in ANAMES)h+='<button data-v="'+k+'" class="'+(AV===k?'on':'')+'">'+ANAMES[k]+' ('+AD[k].length+')</button>';
+ h+='<button data-v="conf" class="'+(AV==="conf"?'on':'')+'">✅ Confirmações</button><button data-v="cfg" class="'+(AV==="cfg"?'on':'')+'">🛠️ Configurações</button></div>';
+ if(DIRTY)h+='<div class="dirty">⚠️ Alterações não salvas</div>';
+ if(MSG)h+='<div class="ok">'+esc(MSG)+'</div>';
+ if(AV==="conf")h+=admConf();else if(AV==="dash")h+=admDash();else if(AV==="cfg")h+=admCfg();else h+=admList();
+ $("admBody").innerHTML=h+'</div>'}
+
+var CF={nome:"",tel:"",serv:"",data:"",chega:"",saida:"",local:"",mot:"",mottel:"",pass:"",obs:"",valor:"",cod:"VC-"+Math.floor(1000+Math.random()*9000),dica:"Chegue 10 minutos antes. Leve documento com foto, protetor solar e roupa leve.",inc:{cod:1,valor:1,dica:1,serv:1,data:1,chega:1,saida:1,local:1,mot:1,pass:0,obs:1,contato:1}};
+var CFL=[["cod","Código da reserva"],["valor","Valor pago"],["dica","Orientações (o que levar)"],["serv","Serviço"],["data","Data"],["chega","Horário de chegada / embarque"],["saida","Horário de saída / retorno"],["local","Local de encontro"],["mot","Motorista / guia e telefone"],["pass","Nº de passageiros"],["obs","Observações"],["contato","Contato da empresa"]];
+function fdate(v){return v?v.split("-").reverse().join("/"):""}
+function cfMsg(){var c=CF,i=c.inc,L=[];
+ L.push("Olá"+(c.nome?", *"+c.nome+"*":"")+"! ✅ Seu pagamento foi confirmado. Segue sua reserva com a *"+AD.cfg.nome+"*:");L.push("");
+ if(i.cod&&c.cod)L.push("🔖 *Reserva:* "+c.cod);
+ if(i.serv&&c.serv)L.push("🧭 *Serviço:* "+c.serv);
+ if(i.data&&c.data)L.push("📅 *Data:* "+fdate(c.data));
+ if(i.chega&&c.chega)L.push("🕒 *Chegada / embarque:* "+c.chega);
+ if(i.saida&&c.saida)L.push("🕔 *Saída / retorno:* "+c.saida);
+ if(i.local&&c.local)L.push("📍 *Local de encontro:* "+c.local);
+ if(i.pass&&c.pass)L.push("👥 *Passageiros:* "+c.pass);
+ if(i.mot&&(c.mot||c.mottel))L.push("🚐 *Motorista/guia:* "+c.mot+(c.mottel?" — "+c.mottel:""));
+ if(i.valor&&c.valor)L.push("💳 *Valor pago:* R$ "+c.valor);
+ if(i.obs&&c.obs)L.push("📝 *Observações:* "+c.obs);
+ if(i.dica&&c.dica)L.push("🎒 *Orientações:* "+c.dica);
+ if(i.contato&&AD.cfg.whats)L.push("📞 *Contato da empresa:* +"+AD.cfg.whats+(AD.cfg.email?" · "+AD.cfg.email:""));
+ L.push("");L.push("Qualquer dúvida é só responder esta mensagem. Boa viagem! 🌴");return L.join("\n")}
+function admConf(){var c=CF,sv=[];["transfer","passeio","viagem"].forEach(function(k){AD[k].forEach(function(x){sv.push(x)})});
+ var h='<h2>✅ Confirmação para o cliente</h2><p class="note">Preencha, marque o que enviar e mande pelo WhatsApp do cliente após o pagamento.</p><div class="it"><div class="ib">'
+ +'<div class="g2"><div><label>Nome do cliente</label><input data-k="nome" value="'+esc(c.nome)+'"></div><div><label>WhatsApp do cliente</label><input data-k="tel" type="tel" inputmode="tel" placeholder="(81) 9 0000-0000" value="'+esc(c.tel)+'"></div></div>'
+ +'<label>Serviço</label><select data-k="serv"><option value="">— escolher —</option>'+sv.map(function(x){var t=x.n+(x.o||x.g?" ("+x.o+" → "+x.g+")":"");return '<option value="'+esc(t)+'"'+(t===c.serv?' selected':'')+'>'+esc(x.n)+'</option>'}).join("")+'</select>'
+ +'<div class="g2"><div><label>Data</label><input data-k="data" type="date" value="'+esc(c.data)+'"></div><div><label>Passageiros</label><input data-k="pass" inputmode="numeric" value="'+esc(c.pass)+'"></div></div>'
+ +'<div class="g2"><div><label>Chegada / embarque</label><input data-k="chega" type="time" value="'+esc(c.chega)+'"></div><div><label>Saída / retorno</label><input data-k="saida" type="time" value="'+esc(c.saida)+'"></div></div>'
+ +'<label>Local de encontro</label><input data-k="local" value="'+esc(c.local)+'">'
+ +'<div class="g2"><div><label>Motorista / guia</label><input data-k="mot" value="'+esc(c.mot)+'"></div><div><label>Telefone dele</label><input data-k="mottel" type="tel" value="'+esc(c.mottel)+'"></div></div>'
+ +'<div class="g2"><div><label>Código da reserva</label><input data-k="cod" value="'+esc(c.cod)+'"></div><div><label>Valor pago (R$)</label><input data-k="valor" inputmode="decimal" value="'+esc(c.valor)+'"></div></div><label>Orientações ao cliente</label><textarea data-k="dica" rows="2">'+esc(c.dica)+'</textarea><label>Observações</label><textarea data-k="obs" rows="2">'+esc(c.obs)+'</textarea>'
+ +'<label>O que enviar</label>'+CFL.map(function(a){return '<label style="display:flex;gap:10px;align-items:center;font-weight:500;margin:4px 0"><input type="checkbox" data-inc="'+a[0]+'" style="width:24px;min-height:24px"'+(c.inc[a[0]]?' checked':'')+'>'+a[1]+'</label>'}).join("")
+ +'<label>Prévia da mensagem</label><textarea id="cPrev" rows="10" readonly>'+esc(cfMsg())+'</textarea>'
+ +'<button class="mini" id="cSend" type="button" style="background:#25D366">📲 Enviar pelo WhatsApp</button><button class="mini light" id="cMe" type="button">📥 Enviar cópia para mim</button><button class="mini light" id="cCopy" type="button">Copiar</button><button class="mini gr" id="cClear" type="button">Limpar</button><div class="note" id="cErr"></div></div></div>';
+ var hs=(AD.conf||[]);h+='<h2>Enviadas ('+hs.length+')</h2>';
+ if(!hs.length)h+='<p class="note">Nenhuma ainda.</p>';
+ hs.slice().reverse().forEach(function(r){h+='<div class="it"><div class="ih" style="cursor:default"><div class="tt"><b>'+esc(r.nome||"Cliente")+'</b><small>'+esc(r.serv)+'</small><small>'+fdate(r.data)+' · '+esc(r.chega)+(r.saida?' → '+esc(r.saida):'')+'</small></div><small>'+esc(r.em)+'</small></div></div>'});
+ return h}
+function cfUpdate(){var e=$("cPrev");if(e)e.value=cfMsg()}
+function admDash(){
+ var h='<div class="kpis">';
+ ["transfer","passeio","viagem"].forEach(function(k){
+  var a=AD[k],on=a.filter(function(x){return x.on}),pr=on.filter(function(x){return x.p>0}),avg=pr.length?pr.reduce(function(t,x){return t+x.p},0)/pr.length:0;
+  var veic=on.reduce(function(t,x){return t+(x.u==="veículo"?(+x.veic||0):0)},0),seats=on.reduce(function(t,x){return t+(x.u==="veículo"?(x.cap*x.veic||0):0)},0);
+  h+='<div class="kpi"><small>'+ANAMES[k]+'</small><b>'+on.length+'/'+a.length+'</b><small>ativos · preço médio '+money(Math.round(avg))+'</small>'+(veic?'<br><small>'+veic+' veículo(s) · '+seats+' lugares</small>':'')+'</div>'});
+ h+='</div><p class="note">Use as abas para editar partida, chegada, valores, pessoas e veículos. Lembre de tocar em <b>Salvar</b>.</p>';
+ h+='<h2>Publicar para todos os clientes</h2><p class="note">Como o site não tem servidor, o Salvar vale só neste aparelho. Para atualizar o site de todos, toque em "Copiar dados" e envie o texto para a Zapia republicar.</p><button class="mini" id="aExp" type="button">📋 Copiar dados</button><button class="mini light" id="aDl" type="button">⬇️ Baixar backup</button><button class="mini light" id="aImp" type="button">⬆️ Colar dados</button>';
+ return h}
+function cf(l,k,ph,type){var v=AD.cfg[k];return '<label>'+l+'</label><input data-c="'+k+'" '+(type?'type="'+type+'" ':'')+'placeholder="'+esc(ph||"")+'" value="'+esc(v)+'">'}
+function admCfg(){var c=AD.cfg,tot=AD.transfer.length+AD.passeio.length+AD.viagem.length,at=0;["transfer","passeio","viagem"].forEach(function(k){AD[k].forEach(function(x){if(x.on)at++})});
+ var h='<h2>🏢 Dados da empresa</h2><div class="it"><div class="ib">'+cf('Nome da empresa','nome')+cf('WhatsApp de reservas (DDI+DDD+número, só números)','whats','5581999999999')+cf('E-mail de contato','email','contato@empresa.com')+cf('Instagram','insta','@suaempresa')+cf('Endereço / região de atendimento','endereco')+cf('Horário de atendimento','horario')+'</div></div>';
+ h+='<h2>🎨 Aparência e textos</h2><div class="it"><div class="ib">'+cf('Imagem do topo (link da imagem)','banner','https://...')+'<label>Cor principal</label><input data-c="cor" type="color" value="'+esc(/^#[0-9a-fA-F]{6}$/.test(c.cor)?c.cor:"#0A7E8C")+'">'+cf('Abertura da mensagem do WhatsApp','saudacao')+'<label>Aviso no rodapé do site</label><textarea data-c="aviso" rows="3">'+esc(c.aviso)+'</textarea></div></div>';
+ h+='<button class="mini" id="aSaveC" type="button">💾 Salvar configurações</button>';
+ h+='<h2>🔑 Segurança</h2><div class="it"><div class="ib"><button class="mini" id="aPw" type="button">Alterar senha</button></div></div>';
+ h+='<h2>ℹ️ Informações do aplicativo</h2><div class="it"><div class="ib"><div class="sum" style="box-shadow:none;margin:0;padding:6px 0"><div><span>Versão</span><span>'+VERSION+'</span></div><div><span>Atualização</span><span>'+UPDATED+'</span></div><div><span>Serviços cadastrados</span><span>'+tot+'</span></div><div><span>Serviços ativos</span><span>'+at+'</span></div><div><span>Transfer / Passeios / Viagens</span><span>'+AD.transfer.length+' / '+AD.passeio.length+' / '+AD.viagem.length+'</span></div><div><span>Reservas</span><span>Via WhatsApp</span></div><div><span>Armazenamento</span><span>Sessão do navegador</span></div><div><span>Endereço do site</span><span style="word-break:break-all;text-align:right">'+esc(location.href.split("#")[0].slice(0,40))+'</span></div></div></div></div>';
+ h+='<h2>📦 Dados e backup</h2><button class="mini" id="aExp" type="button">📋 Copiar dados</button><button class="mini light" id="aDl" type="button">⬇️ Baixar backup</button><button class="mini light" id="aImp" type="button">⬆️ Colar dados</button><button class="mini light" id="aPrint" type="button">📄 Ver lista de preços</button><button class="mini red" id="aRst" type="button">Restaurar padrão</button>';
+ h+='<h2>🚀 Como atualizar o site para todos</h2><ol style="padding-left:20px" class="note"><li>Edite tudo e toque em Salvar.</li><li>Toque em Copiar dados.</li><li>Cole no chat com a Zapia e peça para publicar.</li></ol>';
+ return h}
+function admList(){
+ var a=AD[AV],h='<input class="search" id="aQ" placeholder="🔎 Buscar por nome, partida ou chegada" value="'+esc(Q)+'">';
+ a.forEach(function(x,i){
+  if(Q&&(x.n+x.o+x.g).toLowerCase().indexOf(Q.toLowerCase())<0)return;
+  var op=OPEN===x.id;
+  h+='<div class="it'+(x.on?'':' off')+'" data-i="'+i+'"><div class="ih" data-open="'+x.id+'"><div class="tt"><b>'+esc(x.n)+'</b><small>📍 '+esc(x.o)+' → '+esc(x.g)+'</small><small>'+(x.u==="veículo"?(x.veic||0)+' veículo(s) × '+(x.cap||0)+' pessoas':(x.u==="pessoa"?'Até '+(x.max||'—')+' pessoas':'Orçamento'))+(x.on?'':' · INATIVO')+'</small></div><span class="pr">'+(x.p?money(x.p):'Sob consulta')+'</span><button class="sw'+(x.on?' on':'')+'" data-tog="'+i+'" type="button" aria-label="Ativar/desativar"></button></div>';
+  if(op){
+   h+='<div class="ib">'+fld('Nome do serviço','n',x.n)+'<div class="g2"><div>'+fld('Local de partida','o',x.o)+'</div><div>'+fld('Local de chegada','g',x.g)+'</div></div>'+fld('Descrição (duração, observações)','d',x.d)+'<div class="g2"><div>'+fld('Valor (R$)','p',x.p,'number','step="0.01"')+'</div><div><label>Cobrança</label><select data-f="u">'+["veículo","pessoa","orçamento"].map(function(o){return '<option'+(o===x.u?' selected':'')+'>'+o+'</option>'}).join("")+'</select></div></div>';
+   if(x.u==="veículo")h+='<div class="g2"><div>'+fld('Pessoas por veículo','cap',x.cap,'number','step="1"')+'</div><div>'+fld('Veículos disponíveis','veic',x.veic,'number','step="1"')+'</div></div><p class="note">Capacidade total: '+((x.cap*x.veic)||0)+' pessoas</p>';
+   h+='<div class="g2"><div>'+fld('Mínimo de pessoas','min',x.min,'number','step="1"')+'</div><div>'+(x.u==="veículo"?'':fld('Máximo de pessoas','max',x.max,'number','step="1"'))+'</div></div>'
+   +'<button class="mini light" data-dup="'+i+'" type="button">Duplicar</button><button class="mini light" data-up="'+i+'" type="button">↑ Subir</button><button class="mini light" data-down="'+i+'" type="button">↓ Descer</button><button class="mini red" data-del="'+i+'" type="button">Excluir</button></div>'}
+  h+='</div>'});
+ return h+'<button class="mini" id="aAdd" type="button">+ Adicionar item</button>'}
+function admRead(){
+ document.querySelectorAll("#adm .it[data-i]").forEach(function(el){var o=AD[AV][+el.dataset.i];if(!o)return;el.querySelectorAll("[data-f]").forEach(function(f){var k=f.dataset.f,v=f.value;o[k]=["p","cap","veic","min","max"].indexOf(k)>=0?(parseFloat(v)||0):v})});
+ document.querySelectorAll("#adm [data-c]").forEach(function(f){AD.cfg[f.dataset.c]=f.value})}
+function mv(a,i,j){if(j<0||j>=a.length)return;var t=a[i];a[i]=a[j];a[j]=t}
+function persist(){store.set("vcl_data2",JSON.stringify(D))}
+$("adm").addEventListener("input",function(e){if(e.target.dataset&&e.target.dataset.k){CF[e.target.dataset.k]=e.target.value;cfUpdate();return}
+ if(e.target.dataset&&e.target.dataset.inc){CF.inc[e.target.dataset.inc]=e.target.checked?1:0;cfUpdate();return}
+if(e.target.id==="aQ"){Q=e.target.value;var p=e.target.selectionStart;admRender();var q=$("aQ");q.focus();q.setSelectionRange(p,p);return}
+ if(!DIRTY){DIRTY=true;MSG="";var b=document.querySelector("#adm .nav");if(b&&!document.querySelector("#adm .dirty")){var d=document.createElement("div");d.className="dirty";d.textContent="⚠️ Alterações não salvas";b.after(d)}}});
+$("adm").addEventListener("change",function(e){if(e.target.dataset&&(e.target.dataset.k||e.target.dataset.inc)){if(e.target.dataset.inc)CF.inc[e.target.dataset.inc]=e.target.checked?1:0;else CF[e.target.dataset.k]=e.target.value;cfUpdate();return}
+ if(e.target.dataset&&e.target.dataset.f==="u"){admRead();admRender()}});
+$("adm").onclick=async function(e){
+ var t=e.target;
+ if(t.id==="cCopy"){try{await navigator.clipboard.writeText(cfMsg());\(("cErr").textContent="Mensagem copiada."}catch(x){\)("cErr").textContent="Não deu para copiar. Selecione o texto da prévia."}return}
+ if(t.id==="cMe"){var me=(AD.cfg.whats||"").replace(/\D/g,"");if(!me){$("cErr").textContent="Cadastre seu WhatsApp em Configurações.";return}window.open("https://wa.me/"+me+"?text="+encodeURIComponent("📋 *Cópia da confirmação* — cliente: "+CF.nome+" ("+CF.tel+")\n\n"+cfMsg()),"_blank");return}
+ if(t.id==="cClear"){var inc=CF.inc;CF={nome:"",tel:"",serv:"",data:"",chega:"",saida:"",local:"",mot:"",mottel:"",pass:"",obs:"",valor:"",cod:"VC-"+Math.floor(1000+Math.random()*9000),dica:CF.dica,inc:inc};admRender();return}
+ if(t.id==="cSend"){var dg=CF.tel.replace(/\D/g,"");if(dg.length<10){$("cErr").textContent="Informe o WhatsApp do cliente com DDD.";return}
+  if(dg.length<=11)dg="55"+dg;if(!AD.conf)AD.conf=[];AD.conf.push({nome:CF.nome,serv:CF.serv,data:CF.data,chega:CF.chega,saida:CF.saida,em:new Date().toLocaleString("pt-BR",{day:"2-digit",month:"2-digit",hour:"2-digit",minute:"2-digit"})});D.conf=AD.conf;persist();
+  window.open("https://wa.me/"+dg+"?text="+encodeURIComponent(cfMsg()),"_blank");$("cErr").textContent="Aberto no WhatsApp. Toque em enviar lá.";return}
+ if(t.dataset.tog!==undefined){admRead();var o=AD[AV][+t.dataset.tog];o.on=o.on?0:1;DIRTY=true;admRender();return}
+ var op=t.closest("[data-open]");
+ if(op&&!t.closest("[data-tog]")){admRead();OPEN=OPEN===op.dataset.open?null:op.dataset.open;admRender();return}
+ if(t.dataset.v){admRead();AV=t.dataset.v;OPEN=null;Q="";MSG="";admRender();$("adm").scrollTop=0;return}
+ if(t.dataset.dup!==undefined){admRead();var a=AD[AV],c=JSON.parse(JSON.stringify(a[+t.dataset.dup]));c.id=nid();c.n+=" (cópia)";a.splice(+t.dataset.dup+1,0,c);OPEN=c.id;DIRTY=true;admRender();return}
+ if(t.dataset.up!==undefined){admRead();mv(AD[AV],+t.dataset.up,+t.dataset.up-1);DIRTY=true;admRender();return}
+ if(t.dataset.down!==undefined){admRead();mv(AD[AV],+t.dataset.down,+t.dataset.down+1);DIRTY=true;admRender();return}
+ if(t.dataset.del!==undefined){if(t.dataset.sure){admRead();AD[AV].splice(+t.dataset.del,1);OPEN=null;DIRTY=true;admRender()}else{t.dataset.sure=1;t.textContent="Confirmar exclusão?"}return}
+ if(t.id==="aAdd"){admRead();var n={id:nid(),n:"Novo serviço",o:"",g:"",d:"",p:0,u:AV==="transfer"?"veículo":"pessoa",cap:4,veic:1,min:1,max:AV==="transfer"?0:20,on:1};AD[AV].push(n);OPEN=n.id;DIRTY=true;admRender();return}
+ if(t.id==="aSave"){admRead();D=JSON.parse(JSON.stringify(AD));persist();DIRTY=false;MSG="✅ Aplicado no site nesta sessão. Para ficar permanente para todos os clientes, toque em Resumo > Copiar dados e envie para a Zapia republicar.";S=null;render();admRender();$("adm").scrollTop=0;return}
+ if(t.id==="aClose"){if(DIRTY&&!t.dataset.sure){t.dataset.sure=1;t.textContent="Sair sem salvar?";return}document.body.style.overflow="";$("adm").classList.add("hide");S=null;render();return}
+ if(t.id==="aExp"){admRead();var j=JSON.stringify(AD);try{await navigator.clipboard.writeText(j);MSG="Dados copiados. Cole na conversa com a Zapia."}catch(x){MSG="Não deu para copiar. Use Baixar backup."}admRender();return}
+ if(t.id==="aDl"){admRead();var bl=new Blob([JSON.stringify(AD,null,1)],{type:"application/json"}),a2=document.createElement("a");a2.href=URL.createObjectURL(bl);a2.download="vem-comigo-dados.json";document.body.appendChild(a2);a2.click();a2.remove();return}
+ if(t.id==="aImp"){var v=await dlg("Cole os dados copiados:","t");if(!v)return;try{var o2=JSON.parse(v);if(o2.transfer&&o2.passeio&&o2.viagem){AD=o2;if(!AD.cfg)AD.cfg=D.cfg;DIRTY=true;MSG="Dados importados. Toque em Salvar.";admRender()}else throw 0}catch(x){MSG="Dados inválidos.";admRender()}return}
+ if(t.id==="aSaveC"){admRead();D=JSON.parse(JSON.stringify(AD));persist();DIRTY=false;MSG="✅ Configurações aplicadas.";render();admRender();$("adm").scrollTop=0;return}
+ if(t.id==="aPrint"){admRead();var L=[];["transfer","passeio","viagem"].forEach(function(k){L.push("== "+ANAMES[k]);AD[k].forEach(function(x){L.push(x.n+" | "+x.o+" → "+x.g+" | "+(x.p?money(x.p)+"/"+x.u:"sob consulta")+(x.on?"":" (inativo)"))})});await dlg(L.join("\n"),0,false);return}
+ if(t.id==="aPw"){var cur=await dlg("Senha atual:","pw");if(cur===null)return;if(await sha(cur)!==(store.get("vcl_hash")||DEFAULT_HASH)){MSG="Senha atual incorreta.";admRender();return}var n=await dlg("Nova senha (mín. 6 caracteres):","pw");if(n&&n.length>=6){store.set("vcl_hash",await sha(n));MSG="Senha alterada neste aparelho.";}else if(n!==null)MSG="Senha muito curta.";admRender();return}
+ if(t.id==="aRst"){if(t.dataset.sure){store.del("vcl_data2");location.reload()}else{t.dataset.sure=1;t.textContent="Confirmar restauração?"}}};
 </script>
 </body>
 </html>
